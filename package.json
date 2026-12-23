@@ -1,0 +1,19 @@
+{
+  "name": "polaris",
+  "version": "0.6.0",
+  "private": true,
+  "description": "北辰 / POLARIS：把想做的事拆成一条走得完的线——任务路线、完成验证、撤回与手动挑战",
+  "author": "YiLeina-yamingyu",
+  "license": "MIT",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "node scripts/launch.js",
+    "build": "node scripts/build-app.mjs",
+    "ship": "node scripts/build-app.mjs --install",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "electron": "43.3.0",
+    "rcedit": "^5.0.2"
+  }
+}

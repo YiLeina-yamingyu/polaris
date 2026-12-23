@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+updates/
+.tmp-*/
+.e2e-data/
+.e2e-artifacts/
+*.log
